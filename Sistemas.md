@@ -12,6 +12,8 @@ Dado uma lista de propriedades e eventos, calcula quanto de cada recurso será a
 
 A conta é feita somando o que foi produzido e consumido (este valor é negativo) e aplicando uma taxa relativa aos eventos atuais. Por exemplo:
 
+![Tabela de Recursos e eventos](https://i.imgur.com/5wLEfAJ.png)
+
 # Sistema de Seleção de Propriedades
 
 Na Tela de Mapa o jogador pode selecionar as propriedades já adquiridas clicando nelas. Após o clique aparece uma pequena janela com informações relevantes como:
